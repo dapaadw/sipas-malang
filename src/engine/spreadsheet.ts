@@ -267,13 +267,13 @@ export async function buildWorkbookSheets(
       kpi: 'Total Timbulan Harian (Kota)',
       nilai: toCellValue(kpis.totalTimbulanHari),
       satuan: 'ton/hari',
-      cakupan: 'Kota Malang (Estimasi DLH)',
+      cakupan: 'Kota Malang (Data Resmi DLH)',
     },
     {
       kpi: 'Total Timbulan Tahunan (Kota)',
       nilai: toCellValue(kpis.totalTimbulanTahun),
       satuan: 'ton/tahun',
-      cakupan: 'Kota Malang (Estimasi DLH)',
+      cakupan: 'Kota Malang (Data Resmi DLH)',
     },
     {
       kpi: 'Tingkat Pengurangan Sampah',

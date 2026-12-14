@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --sipas-canvas: #F6F8F7;
+  --sipas-canvas: #FAFBF9;
   --sipas-surface: #FFFFFF;
-  --sipas-border: #E5EAE7;
-  --sipas-text: #111827;
-  --sipas-muted: #4B5563;
-  --sipas-emerald: #15803D;
+  --sipas-border: #E6ECE8;
+  --sipas-text: #0F172A;
+  --sipas-muted: #475569;
+  --sipas-emerald: #0E5A43;
   --sipas-emerald-soft: #ECFDF5;
   --sipas-blue: #2563EB;
   --sipas-blue-soft: #EFF6FF;
@@ -14,6 +14,21 @@
   --sipas-amber-soft: #FFFBEB;
   --sipas-slate: #64748B;
   --sipas-slate-soft: #F1F5F9;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-panel {
+  animation: fadeSlideUp 180ms ease-out;
 }
 
 @layer base {

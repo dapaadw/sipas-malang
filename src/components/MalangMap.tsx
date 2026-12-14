@@ -112,7 +112,7 @@ export const MalangMap: React.FC<MalangMapProps> = ({
             <span>${formatInt(d.penduduk)} jiwa</span>
           </div>
           <div style="margin-top:6px;padding-top:5px;border-top:1px solid #E2E8F0;font-size:11px;color:#475569;">
-            Estimasi DLH ${d.tahun} (bukan tonase aktual TPA)
+            Data DLH ${d.tahun} (bukan tonase aktual TPA)
           </div>
         </div>
       `;

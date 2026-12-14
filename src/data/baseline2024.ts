@@ -10,7 +10,7 @@ import type {
 export const BASELINE_DATASET_2024: SipasDataset = {
   metadata: {
     sourceType: 'official_baseline_2024',
-    sourceLabel: 'Data Dasar DLH Kota Malang 2024 · Estimasi Tahunan (Non Real-Time)',
+    sourceLabel: 'Data Resmi DLH Kota Malang 2024 · Laporan Tahunan (Non Real-Time)',
     tahunDasar: 2024,
     isOfficialBaseline: true,
     lastUpdated: '2025-02-26',
@@ -33,7 +33,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       statusData: 'A',
       lat: -7.9439,
       lng: 112.6462,
-      fokusKajian: 'Estimasi timbulan sampah dan kesiapan pengelolaan lingkungan',
+      fokusKajian: 'Data timbulan sampah & kesiapan pengelolaan lingkungan',
     },
     {
       id: 'kedungkandang',
@@ -47,7 +47,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       statusData: 'A',
       lat: -8.0015,
       lng: 112.6565,
-      fokusKajian: 'Estimasi timbulan sampah dan kebutuhan penguatan pengelolaan',
+      fokusKajian: 'Data timbulan sampah & penguatan pengelolaan hulu',
     },
     {
       id: 'klojen',
@@ -61,7 +61,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       statusData: 'A',
       lat: -7.9771,
       lng: 112.6338,
-      fokusKajian: 'Estimasi timbulan sampah dan kesiapan infrastruktur persampahan',
+      fokusKajian: 'Data timbulan sampah & kesiapan infrastruktur kota',
     },
     {
       id: 'lowokwaru',
@@ -75,7 +75,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       statusData: 'A',
       lat: -7.9434,
       lng: 112.6152,
-      fokusKajian: 'Estimasi timbulan sampah dan potensi pengelolaan berbasis masyarakat',
+      fokusKajian: 'Data timbulan sampah & potensi pengelolaan masyarakat',
     },
     {
       id: 'sukun',
@@ -89,7 +89,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       statusData: 'A',
       lat: -7.997,
       lng: 112.6175,
-      fokusKajian: 'Estimasi timbulan sampah dan keterkaitan dengan TPA Supit Urang',
+      fokusKajian: 'Data timbulan sampah & keterkaitan dengan TPA Supit Urang',
       catatan:
         'Lokasi TPA Supit Urang berada di Kel. Mulyorejo, Kec. Sukun, namun melayani seluruh Kota Malang.',
     },
@@ -180,7 +180,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       'Risiko kebakaran TPA akibat akumulasi gas dan beban sampah residu',
     ],
     penegasanSukun:
-      'Meskipun berlokasi di Kecamatan Sukun, TPA Supit Urang melayani seluruh Kota Malang. Estimasi timbulan Kecamatan Sukun (153,71 ton/hari) tidak sama dengan tonase sampah asal Sukun yang masuk ke TPA.',
+      'Meskipun berlokasi di Kecamatan Sukun, TPA Supit Urang melayani seluruh Kota Malang. Data timbulan Kecamatan Sukun (153,71 ton/hari) tidak sama dengan tonase sampah asal Sukun yang masuk ke TPA.',
   },
   variables: [
     {
@@ -190,7 +190,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       sumber: 'DLH Kota Malang 2024',
       cakupan: '5 Kecamatan & Kota',
       status: 'A',
-      catatan: 'Dataset estimasi tahunan resmi terbitan 26 Februari 2025.',
+      catatan: 'Dataset tahunan resmi terbitan 26 Februari 2025.',
     },
     {
       no: 2,
@@ -199,7 +199,7 @@ export const BASELINE_DATASET_2024: SipasDataset = {
       sumber: 'DLH 2024 dan BPS Kota Malang 2025',
       cakupan: '5 Kecamatan & Kota',
       status: 'A',
-      catatan: 'Basis perhitungan estimasi timbulan per wilayah.',
+      catatan: 'Basis perhitungan data timbulan per wilayah.',
     },
     {
       no: 3,
